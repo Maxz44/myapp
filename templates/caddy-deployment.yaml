@@ -16,7 +16,7 @@ spec:
         io.kompose.service: caddy
     spec:
       containers:
-        - image: caddy
+        - image: nginx
           name: caddy
           ports:
             - containerPort: 80
